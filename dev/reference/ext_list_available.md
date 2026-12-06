@@ -27,7 +27,7 @@ with columns: `name`, `version`, `description`.
 ``` r
 conn <- DBI::dbConnect(duckdb::duckdb())
 #> duckdb keeps downloaded extensions and secrets in a temporary directory:
-#> ℹ /tmp/RtmpORw16c/duckdb
+#> ℹ /tmp/Rtmp7llCN6/duckdb
 #> This is removed when the R session ends.
 #> • Extensions are re-downloaded each session.
 #> • Secrets are lost.
@@ -35,7 +35,7 @@ conn <- DBI::dbConnect(duckdb::duckdb())
 #> ℹ Run duckdb(shared_home = FALSE) to accept the temporary directory (and silence this message).
 #> ℹ See ?duckdb_storage for details and alternatives.
 ext_list_available(conn)
-#> # A tibble: 30 × 3
+#> # A tibble: 32 × 3
 #>    name           version description                                           
 #>    <chr>          <chr>   <chr>                                                 
 #>  1 autocomplete   ""      Adds support for autocomplete in the shell            
@@ -48,6 +48,6 @@ ext_list_available(conn)
 #>  8 encodings      ""      All unicode encodings to UTF-8                        
 #>  9 excel          ""      Adds support for Excel-like format strings            
 #> 10 fts            ""      Adds support for Full-Text Search Indexes             
-#> # ℹ 20 more rows
+#> # ℹ 22 more rows
 DBI::dbDisconnect(conn, shutdown = TRUE)
 ```
