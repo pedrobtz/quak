@@ -27,7 +27,7 @@ with columns `name`, `value`, `description`.
 ``` r
 conn <- DBI::dbConnect(duckdb::duckdb())
 #> duckdb keeps downloaded extensions and secrets in a temporary directory:
-#> ℹ /tmp/Rtmp7llCN6/duckdb
+#> ℹ /tmp/RtmpsVVjo7/duckdb
 #> This is removed when the R session ends.
 #> • Extensions are re-downloaded each session.
 #> • Secrets are lost.
